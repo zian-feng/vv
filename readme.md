@@ -8,9 +8,9 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ***
 
-`vv` is a simple shell utility tool meant to be used for toggling virtual environments for [`venv`](https://github.com/pypa/virtualenv) and [`uv`](https://github.com/astral-sh/uv) projects.
+`vv` is a simple shell utility for toggling virtual environments in [`venv`](https://docs.python.org/3/library/venv.html) and [`uv`](https://github.com/astral-sh/uv) projects.
 
-it is a drop in replacement for `source .venv/bin/activate` and `deactivate`.
+It is a drop-in replacement for `source .venv/bin/activate` and `deactivate`.
 
 <p align="center">
   <img src="assets/carbon.png" width="500" alt="carbon example">
@@ -30,11 +30,14 @@ install the latest stable version `v0.1.0`
 curl -fsSL https://raw.githubusercontent.com/zian-feng/vv/v0.1.0/install.sh | sh
 ```
 
-homebrew tap
+Homebrew
 ```zsh
 brew tap zian-feng/vv https://github.com/zian-feng/vv
 brew install vv
+vv-init
 ```
+
+Restart your shell, or run the source command printed by `vv-init`.
 
 <br>
 

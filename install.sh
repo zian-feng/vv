@@ -2,7 +2,8 @@
 
 set -eu
 
-repo="${VV_REPO:-https://raw.githubusercontent.com/zian-feng/vv/main}"
+version="v0.1.0"
+repo="${VV_REPO:-https://raw.githubusercontent.com/zian-feng/vv/$version}"
 install_dir="${VV_INSTALL_DIR:-$HOME/.local/share/vv}"
 
 need_cmd() {
